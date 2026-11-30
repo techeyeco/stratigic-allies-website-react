@@ -8,7 +8,7 @@ import "swiper/css/pagination";
 
 // --- Replace these with your real asset paths ---
 import bookCover from "../../assets/B2B/bookcover.png";
-import kotlerImpactLogo from "../../assets/kotlerlogo-white.png";
+import GMMLogo from "../../assets/GMM Logo inverse.png";
 import strategicAllies from "../../assets/logo/Vertical 01.png";
 import phoenixTower from "../../assets/B2B/phoneix-tower.jpg";
 
@@ -46,12 +46,12 @@ export default function B2BBrandManagement() {
     },
     {
       name: "Dr. Waldemar Pfoertsch",
-      title: "B2B Branding Expert",
+      title: "B2B Brand Management Expert",
       img: drWaldemar,
     },
     {
       name: "Zanear Jabbar Ssali",
-      title: "CEO, Strategic Allies",
+      title: "University Lecturer & Founder of Strategic Allies",
       img: authorZanear,
     },
   ];
@@ -142,7 +142,7 @@ export default function B2BBrandManagement() {
     {
       name: "Zanear Jabbar Ssali",
       university: "Erbil Polytechnic University",
-      role: "Chair, Kotler Impact Advisory Board Iraq",
+      role: "University Lecturer & Founder of Strategic Allies",
       img: board4,
     },
     {
@@ -174,12 +174,12 @@ export default function B2BBrandManagement() {
               A landmark case-studies collection by Philip Kotler, Waldemar
               Pfoertsch, and Zanear Jabbar Ssali, bringing Iraq&apos;s leading
               brands onto the global stage through Strategic Allies&apos;
-              exclusive partnership with Kotler Impact.
+              exclusive partnership with Global Marketing Nexus.
             </p>
             <div className="flex items-center gap-8 mt-4 ">
               <img
-                src={kotlerImpactLogo}
-                alt="Kotler Impact"
+                src={GMMLogo}
+                alt="Global Marketing Nexus"
                 className="h-12 object-contain "
               />
               <img
@@ -415,7 +415,7 @@ function AdvisoryBoard({ board }) {
         data-aos-duration="1000"
         className="text-xl lg:text-3xl font-bold mb-10"
       >
-        Kotler Impact Advisory Board Iraq
+        B2B Advisory Board Iraq
       </p>
       <div className="flex flex-wrap justify-center gap-8">
         {board.map((person, index) => (
