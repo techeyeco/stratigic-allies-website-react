@@ -32,6 +32,7 @@ import board2 from "../../assets/Board/img16.png";
 import board3 from "../../assets/Board/img3.png";
 import board4 from "../../assets/Board/img19.png";
 import board5 from "../../assets/Board/img22.jpg";
+import board6 from "../../assets/B2B/dr.hussein.jpeg";
 
 export default function B2BBrandManagement() {
   React.useEffect(() => {
@@ -150,6 +151,12 @@ export default function B2BBrandManagement() {
       university: "Cihan University Duhok",
       role: "Business Administration Department",
       img: board5,
+    },
+    {
+      name: "Dr. Hussein Al-Kinani",
+      university: "Baghdad University",
+      role: "Advisory Board Member",
+      img: board6,
     },
   ];
 
