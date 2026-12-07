@@ -154,7 +154,7 @@ export default function B2BBrandManagement() {
     },
     {
       name: "Dr. Hussein Al-Kinani",
-      university: "Baghdad University",
+      university: "Al-Bayan University Baghdad",
       role: "Advisory Board Member",
       img: board6,
     },
